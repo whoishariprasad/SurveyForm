@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* <<<< Body Styling >>>> */
+body {
+      font-family: Arial, sans-serif;
+      background: #f7edd9;
+      padding: 15px;
+    }
+
+    /* <<<< Form Container >>>> */
+    .container {
+      max-width: 550px;
+      background: rgb(224, 216, 180);
+      padding: 30px;
+      margin: auto;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      text-align: center;
+      color: #333333;
+    }
+
+    /* <<<< Lable Styling >>>> */
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    /* <<<< Input & Select fields >>>> */
+    #name,
+    #email,
+    #country,
+    #feedback,
+    #age {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #cccccc;
+      border-radius: 4px;
+      outline: none;
+    }
+
+    /* Input focus effect */
+    #name:focus,
+    #email:focus,
+    #country:focus,
+    #feedback:focus,
+    #age:focus {
+      border-color: #a3ab1a;
+      outline: none;
+    }
+
+    textarea {
+      resize: vertical;
+      height: 80px;
+    }
+
+     /* Gender option layout */
+    .gender-option {
+      display: flex;
+      gap: 15px;
+      margin-top: 8px;
+      font-weight: normal;
+    }
+    
+    .gender-option label {
+      font-weight: normal;
+      color: #555;
+    }
+
+   /* <<<< Submit Button >>>> */
+    button {
+      margin-top: 20px;
+      width: 100%;
+      background-color: #a79e3e;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
